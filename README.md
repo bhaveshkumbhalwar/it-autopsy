@@ -10,7 +10,7 @@ step-by-step comparison view.
 Nothing in the analysis path executes the uploaded code or commands: traces are
 parsed as data only. Secrets and PII are redacted before storage and again at the
 API boundary 
- 
+  
 ---
 
 ## Layout. 
