@@ -20,7 +20,7 @@ backend/    FastAPI + SQLAlchemy + SQLite (Postgres-ready), analysis engine, tes
 frontend/   React + Vite + TypeScript + Tailwind (dark/light, responsive)
 ```
 
-## Setup
+## Setup 
 
 Requires Python 3.11+ and Node 18+.
 
